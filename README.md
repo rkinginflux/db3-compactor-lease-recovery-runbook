@@ -30,7 +30,7 @@ It targets the failure mode where:
 ```bash
 chmod +x scripts/fix-broken-lease-objects.sh
 
-KUBECONFIG=/home/dad/.kube/admin.conf \
+KUBECONFIG=/home/$USER/.kube/admin.conf \
 ./scripts/fix-broken-lease-objects.sh \
   --endpoint http://192.168.0.19:8333 \
   --bucket lab \
@@ -42,7 +42,7 @@ KUBECONFIG=/home/dad/.kube/admin.conf \
 ## Dry run
 
 ```bash
-KUBECONFIG=/home/dad/.kube/admin.conf \
+KUBECONFIG=/home/$USER/.kube/admin.conf \
 ./scripts/fix-broken-lease-objects.sh --dry-run
 ```
 
